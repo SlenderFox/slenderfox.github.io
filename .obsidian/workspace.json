@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "83dd4ad2b638d2ff",
+        "id": "d29de2a5f93bcd2a",
         "type": "tabs",
         "children": [
           {
-            "id": "590d61d96bf1c243",
+            "id": "735941bb4b2abe47",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -82,11 +82,12 @@
               "title": "History"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 241.69921875
+    "width": 294.80078125
   },
   "right": {
     "id": "458c91cc2745854f",
@@ -200,7 +201,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 250.4609375
+    "width": 315.48046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -212,10 +213,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "3550c9ab969268ae",
+  "active": "735941bb4b2abe47",
   "lastOpenFiles": [
+    "Index.md",
     "Test.md",
-    "Untitled.md",
+    "Test.md",
     "Welcome.md"
   ]
 }
