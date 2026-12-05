@@ -28,10 +28,10 @@ jobs:
           configuration: |
             plugins:
               - source: "@quartz-themes/core"
-              enabled: true
-              options:
-                theme: "Maple"
-                styleSettings: ${{ steps.style.outputs.json }}
+                enabled: true
+                options:
+                  theme: "Maple"
+                  styleSettings: ${{ steps.style.outputs.json }}
 
   deploy:
     needs: build
