@@ -1,0 +1,53 @@
+{
+  "app:toggle-left-sidebar": [
+    {
+      "key": "B",
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ]
+    }
+  ],
+  "app:toggle-right-sidebar": [
+    {
+      "key": "B",
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ]
+    }
+  ],
+  "editor:toggle-bold": [
+    {
+      "key": "B",
+      "modifiers": [
+        "Mod"
+      ]
+    }
+  ],
+  "editor:toggle-source": [
+    {
+      "key": "E",
+      "modifiers": [
+        "Mod"
+      ]
+    }
+  ],
+  "graph:open-local": [
+    {
+      "key": "G",
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ]
+    }
+  ],
+  "markdown:toggle-preview": [
+    {
+      "key": "R",
+      "modifiers": [
+        "Mod"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "accentColor": "#2dcf2a",
+  "baseFontSizeAction": true,
+  "cssTheme": "Maple",
+  "interfaceFontFamily": "JetBrainsMono Nerd Font",
+  "monospaceFontFamily": "JetBrainsMonoNL Nerd Font Mono",
+  "showRibbon": false,
+  "showViewHeader": true,
+  "textFontFamily": "JetBrainsMono Nerd Font"
+}
