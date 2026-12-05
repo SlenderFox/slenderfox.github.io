@@ -64,14 +64,14 @@
       "yaml-sort-order-for-other-keys": "None"
     },
     "yaml-timestamp": {
-      "enabled": false,
+      "enabled": true,
       "date-created": true,
       "date-created-key": "date-created",
-      "date-created-source-of-truth": "file system",
+      "date-created-source-of-truth": "frontmatter",
       "date-modified": true,
       "date-modified-key": "date-modified",
       "date-modified-source-of-truth": "file system",
-      "format": "dddd, MMMM Do YYYY, h:mm:ss a",
+      "format": "YYYY-MM-DDThh:mm:ssZ",
       "convert-to-utc": false,
       "update-on-file-contents-updated": "never"
     },
@@ -311,8 +311,8 @@
   "lintCommands": [],
   "customRegexes": [],
   "commonStyles": {
-    "aliasArrayStyle": "multi-line",
-    "tagArrayStyle": "single-line",
+    "aliasArrayStyle": "single string to multi-line",
+    "tagArrayStyle": "single string to multi-line",
     "defaultArrayStyle": "single-line",
     "minimumNumberOfDollarSignsToBeAMathBlock": 2,
     "escapeCharacter": "\"",
