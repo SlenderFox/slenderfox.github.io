@@ -24,7 +24,6 @@ jobs:
         run: echo "json=$(jq -c . .obsidian/plugins/obsidian-style-settings/data.json)" >> "$GITHUB_OUTPUT"
       - uses: quartz-community/action@v1
         with:
-          directory: .
           configuration: |
             plugins:
               - source: "@quartz-themes/core"
