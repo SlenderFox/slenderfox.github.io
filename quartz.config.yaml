@@ -3,11 +3,6 @@ configuration:
   pageTitle: Blog Thing
   baseUrl: slenderfox.github.io
 plugins:
-  - source: "@quartz-themes/core"
-    enabled: true
-    options:
-      theme: "Maple"
-      styleSettings: .obsidian/plugins/obsidian-style-settings/data.json
   - source: "@quartz-community/note-properties"
     enabled: true
     options:

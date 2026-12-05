@@ -19,9 +19,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Load Obsidian Style Settings
+        id: style
+        run: echo "json=$(jq -c . .obsidian/plugins/obsidian-style-settings/data.json)" >> "$GITHUB_OUTPUT"
       - uses: quartz-community/action@v1
         with:
           directory: .
+          configuration: |
+            plugins:
+              - source: "@quartz-themes/core"
+              enabled: true
+              options:
+                theme: "Maple"
+                styleSettings: ${{ steps.style.outputs.json }}
 
   deploy:
     needs: build
