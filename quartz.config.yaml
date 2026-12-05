@@ -1,0 +1,6 @@
+extends: default
+configuration:
+  pageTitle: Blog Thing
+plugins:
+  - source: "@quartz-themes/core"
+    enabled: true
