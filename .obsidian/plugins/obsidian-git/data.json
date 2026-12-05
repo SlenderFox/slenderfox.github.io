@@ -1,5 +1,5 @@
 {
-  "commitMessage": "vault backup: {{date}}",
+  "commitMessage": "",
   "autoCommitMessage": "vault backup: {{date}}",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
@@ -29,7 +29,7 @@
   "refreshSourceControl": true,
   "basePath": "",
   "differentIntervalCommitAndPush": false,
-  "changedFilesInStatusBar": false,
+  "changedFilesInStatusBar": true,
   "limitToVault": false,
   "showedMobileNotice": true,
   "refreshSourceControlTimer": 7000,
@@ -42,8 +42,8 @@
   "authorInHistoryView": "hide",
   "dateInHistoryView": false,
   "diffStyle": "split",
-  "diffTimeout": 50,
-  "autoStageOnEmptyIndex": true,
+  "diffTimeout": 100,
+  "autoStageOnEmptyIndex": false,
   "hunks": {
     "showSigns": false,
     "hunkCommands": false,
