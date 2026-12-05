@@ -2,5 +2,6 @@
   "alwaysUpdateLinks": true,
   "propertiesInDocument": "hidden",
   "showUnsupportedFiles": true,
-  "tabSize": 3
+  "tabSize": 3,
+  "showInlineTitle": false
 }
