@@ -22,9 +22,9 @@
       "enabled": true
     },
     "format-yaml-array": {
-      "enabled": false,
-      "alias-key": true,
-      "tag-key": true,
+      "enabled": true,
+      "alias-key": false,
+      "tag-key": false,
       "default-array-keys": true,
       "force-single-line-array-style": null,
       "force-multi-line-array-style": null
@@ -34,10 +34,10 @@
       "text-to-insert": null
     },
     "move-inline-fields-to-yaml": {
-      "enabled": false,
+      "enabled": true,
       "how-to-handle-full-line-fields": "Move and remove",
-      "how-to-handle-bracketed-fields": "Leave in place",
-      "how-to-handle-existing-keys": "Skip",
+      "how-to-handle-bracketed-fields": "Move and keep in text",
+      "how-to-handle-existing-keys": "Merge into list",
       "inline-keys-to-ignore": null
     },
     "move-tags-to-yaml": {
@@ -58,10 +58,14 @@
       "sort-order": "Ascending Alphabetical"
     },
     "yaml-key-sort": {
-      "enabled": false,
-      "yaml-key-priority-sort-order": null,
+      "enabled": true,
+      "yaml-key-priority-sort-order": [
+        "aliases",
+        "tags",
+        "cssclasses"
+      ],
       "priority-keys-at-start-of-yaml": true,
-      "yaml-sort-order-for-other-keys": "None"
+      "yaml-sort-order-for-other-keys": "Ascending Alphabetical"
     },
     "yaml-timestamp": {
       "enabled": true,
@@ -78,13 +82,13 @@
     "yaml-title": {
       "enabled": false,
       "title-key": "title",
-      "mode": "filename"
+      "mode": "first-h1-or-filename-if-h1-missing"
     },
     "yaml-title-alias": {
       "enabled": true,
-      "preserve-existing-alias-section-style": true,
-      "keep-alias-that-matches-the-filename": true,
-      "use-yaml-key-to-keep-track-of-old-filename-or-heading": true,
+      "preserve-existing-alias-section-style": false,
+      "keep-alias-that-matches-the-filename": false,
+      "use-yaml-key-to-keep-track-of-old-filename-or-heading": false,
       "alias-helper-key": "linter-yaml-title-alias",
       "remove-alias-if-empty": true
     },
@@ -298,22 +302,36 @@
   "textAreaSettingsConvertedToListItemSettings": true,
   "defaultArrayStyleMovedToCommonStyles": true,
   "additionalFileExtensions": [],
-  "foldersToIgnore": [],
+  "foldersToIgnore": [
+    "bases",
+    "templates",
+    "attachments"
+  ],
   "filesToIgnore": [
+    {
+      "label": "Canvas Files",
+      "match": ".*\\.canvas$",
+      "flags": "i"
+    },
+    {
+      "label": "Base files",
+      "match": ".*\\.base$",
+      "flags": "i"
+    },
     {
       "label": "Excalidraw Files",
       "match": ".*\\.excalidraw\\.md$",
       "flags": "i"
     }
   ],
-  "linterLocale": "en-au",
+  "linterLocale": "system-default",
   "logLevel": "ERROR",
   "lintCommands": [],
   "customRegexes": [],
   "commonStyles": {
     "aliasArrayStyle": "single string to multi-line",
-    "tagArrayStyle": "single string to multi-line",
-    "defaultArrayStyle": "single-line",
+    "tagArrayStyle": "single-line",
+    "defaultArrayStyle": "multi-line",
     "minimumNumberOfDollarSignsToBeAMathBlock": 2,
     "escapeCharacter": "\"",
     "removeUnnecessaryEscapeCharsForMultiLineArrays": true
