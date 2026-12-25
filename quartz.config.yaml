@@ -12,3 +12,7 @@ plugins:
     options:
       priority:
         - frontmatter
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    options:
+      strictLineBreaks: true
